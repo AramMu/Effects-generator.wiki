@@ -2,7 +2,7 @@ Welcome to the Effects-generator wiki!\
 TODO: explain briefly about the program\
 \
 List of current generators:\
-Forest Fire Spread\
+[Forest Fire Spread](https://github.com/AramMu/Effects-generator/wiki/Forest-Fire-Spread)\
 Crystal Growth\
 Diffusion Limited Aggregation\
 Magnetized Particle Growing\
