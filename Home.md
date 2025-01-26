@@ -14,7 +14,7 @@ Smoke\
 Wire Connection\
 Random Moving Particle\
 Voronoi Diagram\
-TV Noise\
+[TV Noise](https://github.com/AramMu/Effects-generator/wiki/TV-Noise)\
 Pixelated Lightning\
 TODO: make them hyperlinks to description pages of each one\
 \
